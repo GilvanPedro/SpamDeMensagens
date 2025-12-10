@@ -53,6 +53,7 @@ O programa é executado via linha de comando e requer que o usuário interaja co
     *   Colar o texto da área de transferência (simulando `CTRL + V`).
     *   Pressionar Enter (simulando o envio).
     *   Repetir o processo 10 vezes com um intervalo de 500 milissegundos entre cada envio.
+    > Se desejar, pode retirar a variável x do loop while e colocar apenas true, para enviar mensagens infinitamente!
 
 ## Licença
 
